@@ -8,7 +8,7 @@ API 명세서
 ### Request - Body
 - 없음
 ### Response - Body
-- [GET] - /api/comment
-- [GET] - /api/dream
-- [GET] - /api/action
-- [GET] - /api/users
+- [[GET] - /api/comment](www.naver.com)
+- [[GET] - /api/dream](www.naver.com)
+- [[GET] - /api/action](www.naver.com)
+- [[GET] - /api/users](www.naver.com)
