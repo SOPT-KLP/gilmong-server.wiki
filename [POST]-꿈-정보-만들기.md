@@ -7,10 +7,10 @@
 ### 요청 바디
 |key|설명|타입|비고|
 |---|---|---|---|
-|dreamName|꿈의 제목|string|-|
-|dreamKeyword|꿈 키워드|string|-|
-|dreamPrice|꿈의 가격|int|-|
-|dreamDescription|꿈의 내용|string|-|
+|`dreamName`|꿈의 제목|`string`|-|
+|`dreamKeyword`|꿈 키워드|`string`|-|
+|`dreamPrice`|꿈의 가격|`int`|-|
+|`dreamDescription`|꿈의 내용|`string`|-|
 ### 응답 바디
 -  
 ### 성공
