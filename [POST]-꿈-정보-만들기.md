@@ -2,7 +2,7 @@
 </br>
 ### 요청 헤더
 ```typescript
-?
+Content-Type: application/json
 ```
 ### 요청 바디
 |key|설명|타입|비고|
@@ -12,7 +12,7 @@
 |`dreamPrice`|꿈의 가격|`int`|-|
 |`dreamDescription`|꿈의 내용|`string`|-|
 ### 응답 바디
--  
+(작성 중)  
 ### 성공
 ```typescript
 {
