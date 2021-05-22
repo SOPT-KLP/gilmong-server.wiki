@@ -2,7 +2,7 @@
 </br>
 ### 요청 헤더
 ```typescript
-?
+Content-Type: application/json
 ```
 ### 요청 바디
 |key|설명|타입|비고|
